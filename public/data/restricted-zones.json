@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Marine Protected Area - Atlantic",
+    "latMin": 24,
+    "latMax": 26,
+    "lonMin": -82,
+    "lonMax": -80
+  },
+  {
+    "name": "No-Fishing Zone - Pacific",
+    "latMin": 35,
+    "latMax": 37,
+    "lonMin": 140,
+    "lonMax": 142
+  },
+  {
+    "name": "Protected Waters - Indian Ocean",
+    "latMin": 15,
+    "latMax": 17,
+    "lonMin": 74,
+    "lonMax": 76
+  }
+]

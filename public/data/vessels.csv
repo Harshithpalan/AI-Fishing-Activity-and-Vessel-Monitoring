@@ -1,0 +1,11 @@
+id,name,mmsi,type,length,tonnage,flag,ownerId
+V001,Atlantic Star,123456789,trawler,45,250,USA,OWN001
+V002,Pacific Explorer,234567890,longliner,38,180,JPN,OWN002
+V003,Indian Queen,345678901,purse_seine,52,320,IND,OWN003
+V004,Northern Lights,456789012,gillnet,35,150,NOR,OWN004
+V005,Southern Cross,567890123,pot,28,120,AUS,OWN005
+V006,Arctic Hunter,678901234,trawler,48,280,RUS,OWN006
+V007,Mediterranean Dream,789012345,longliner,42,200,ITA,OWN007
+V008,Caribbean Breeze,890123456,purse_seine,55,350,PAN,OWN008
+V009,Baltic Warrior,901234567,gillnet,32,140,SWE,OWN009
+V010,African Sunset,012345678,pot,30,130,ZAF,OWN010
